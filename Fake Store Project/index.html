@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fake Store</h1>
+        <div class="top">
+            <input type="text" id="srch" placeholder="Search Product">
+            <select id="cat">
+                <option value="all">All</option>
+                <option value="men's clothing">Men's Clothing</option>
+                <option value="women's clothing">Women's Clothing</option>
+                <option value="electronics">Electronics</option>
+                <option value="jewelery">Jewelry</option>
+            </select>
+            <div class="crtBox">
+                Cart
+                <span id="crtCnt">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="stat">
+        <div class="box">
+            <h3>Total Products</h3>
+            <p id="ttlPrd">0</p>
+        </div>
+        <div class="box">
+            <h3>Average Price</h3>
+            <p id="avgPr">0</p>
+        </div>
+        <div class="box">
+            <h3>Highest Price</h3>
+            <p id="highPr">0</p>
+        </div>
+        <div class="box">
+            <h3>Lowest Price</h3>
+            <p id="lowPr">0</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Products</h2>
+        <p id="load">
+            Loading Products...
+        </p>
+        <div id="prdCon">
+        </div>
+    </section>
+
+    <section>
+        <h2>Cart Items</h2>
+        <div id="crtPrd">
+
+        </div>
+        <div class="ttlBox">
+            <h3>
+                Total Price :
+                Rs.<span id="ttlAmt">0</span>
+            </h3>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            Fake Store API Demo
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
